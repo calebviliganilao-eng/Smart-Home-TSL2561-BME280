@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920">
+<rect width="1200" height="920" fill="#f5f7fa"/>
+<text x="35" y="42" font-family="Arial,sans-serif" font-size="30" fill="#17263a">ESP32 DevKit V1 wiring</text>
+<text x="35" y="70" font-family="Arial,sans-serif" font-size="17" fill="#17263a">Follow printed pin names. Pin positions vary by board. Disconnect USB before wiring.</text>
+<rect x="30" y="95" width="260" height="390" rx="12" fill="#e3edf8" stroke="#65788d" stroke-width="2"/>
+<text x="48" y="127" font-family="Arial,sans-serif" font-size="23" fill="#17263a">Sensor ESP32</text>
+<text x="48" y="183" font-family="Arial,sans-serif" font-size="19" fill="#17263a">3V3</text>
+<polyline points="250,177 420,177" fill="none" stroke="#ce3737" stroke-width="4" stroke-linejoin="round"/>
+<text x="48" y="256" font-family="Arial,sans-serif" font-size="19" fill="#17263a">GND</text>
+<polyline points="250,250 420,250" fill="none" stroke="#303a46" stroke-width="4" stroke-linejoin="round"/>
+<text x="48" y="329" font-family="Arial,sans-serif" font-size="19" fill="#17263a">GPIO21 / SDA</text>
+<polyline points="250,323 420,323" fill="none" stroke="#2675c9" stroke-width="4" stroke-linejoin="round"/>
+<text x="48" y="402" font-family="Arial,sans-serif" font-size="19" fill="#17263a">GPIO22 / SCL</text>
+<polyline points="250,396 420,396" fill="none" stroke="#bd7615" stroke-width="4" stroke-linejoin="round"/>
+<text x="445" y="183" font-family="Arial,sans-serif" font-size="18" fill="#ce3737">3V3</text>
+<text x="445" y="256" font-family="Arial,sans-serif" font-size="18" fill="#303a46">GND</text>
+<text x="445" y="329" font-family="Arial,sans-serif" font-size="18" fill="#2675c9">GPIO21 / SDA</text>
+<text x="445" y="402" font-family="Arial,sans-serif" font-size="18" fill="#bd7615">GPIO22 / SCL</text>
+<rect x="675" y="105" width="225" height="310" rx="12" fill="#ffffff" stroke="#65788d" stroke-width="2"/>
+<text x="685" y="137" font-family="Arial,sans-serif" font-size="19" fill="#17263a">TSL2561</text>
+<text x="685" y="181" font-family="Arial,sans-serif" font-size="16" fill="#ce3737">VCC → 3V3</text>
+<text x="685" y="230" font-family="Arial,sans-serif" font-size="16" fill="#303a46">GND → GND</text>
+<text x="685" y="279" font-family="Arial,sans-serif" font-size="16" fill="#2675c9">SDA → GPIO21</text>
+<text x="685" y="328" font-family="Arial,sans-serif" font-size="16" fill="#bd7615">SCL → GPIO22</text>
+<rect x="925" y="105" width="225" height="310" rx="12" fill="#ffffff" stroke="#65788d" stroke-width="2"/>
+<text x="935" y="137" font-family="Arial,sans-serif" font-size="19" fill="#17263a">BME280</text>
+<text x="935" y="181" font-family="Arial,sans-serif" font-size="16" fill="#ce3737">VCC → 3V3</text>
+<text x="935" y="230" font-family="Arial,sans-serif" font-size="16" fill="#303a46">GND → GND</text>
+<text x="935" y="279" font-family="Arial,sans-serif" font-size="16" fill="#2675c9">SDA → GPIO21</text>
+<text x="935" y="328" font-family="Arial,sans-serif" font-size="16" fill="#bd7615">SCL → GPIO22</text>
+<text x="935" y="390" font-family="Arial,sans-serif" font-size="15" fill="#17263a">CSB → 3V3</text>
+<text x="935" y="410" font-family="Arial,sans-serif" font-size="15" fill="#17263a">SDO → GND</text>
+<text x="675" y="453" font-family="Arial,sans-serif" font-size="17" fill="#17263a">Both sensors share the same four named connections.</text>
+<rect x="30" y="510" width="260" height="325" rx="12" fill="#e3edf8" stroke="#65788d" stroke-width="2"/>
+<text x="48" y="545" font-family="Arial,sans-serif" font-size="23" fill="#17263a">Plug ESP32</text>
+<text x="48" y="596" font-family="Arial,sans-serif" font-size="19" fill="#17263a">GPIO26</text>
+<polyline points="250,590 420,590" fill="none" stroke="#bd7615" stroke-width="4" stroke-linejoin="round"/>
+<text x="435" y="596" font-family="Arial,sans-serif" font-size="19" fill="#bd7615">Relay IN1</text>
+<text x="48" y="644" font-family="Arial,sans-serif" font-size="19" fill="#17263a">GND</text>
+<polyline points="250,638 420,638" fill="none" stroke="#303a46" stroke-width="4" stroke-linejoin="round"/>
+<text x="435" y="644" font-family="Arial,sans-serif" font-size="19" fill="#303a46">Relay GND</text>
+<text x="48" y="692" font-family="Arial,sans-serif" font-size="19" fill="#17263a">GPIO27</text>
+<polyline points="250,686 420,686" fill="none" stroke="#8056bb" stroke-width="4" stroke-linejoin="round"/>
+<text x="435" y="692" font-family="Arial,sans-serif" font-size="19" fill="#8056bb">External button → GND</text>
+<text x="48" y="740" font-family="Arial,sans-serif" font-size="19" fill="#17263a">GPIO2</text>
+<polyline points="250,734 420,734" fill="none" stroke="#2675c9" stroke-width="4" stroke-linejoin="round"/>
+<text x="435" y="740" font-family="Arial,sans-serif" font-size="19" fill="#2675c9">Onboard LED (if fitted)</text>
+<rect x="825" y="535" width="340" height="282" rx="12" fill="#ffffff" stroke="#65788d" stroke-width="2"/>
+<text x="845" y="570" font-family="Arial,sans-serif" font-size="22" fill="#17263a">Relay power</text>
+<text x="845" y="606" font-family="Arial,sans-serif" font-size="19" fill="#17263a">VCC → rated supply</text>
+<text x="845" y="641" font-family="Arial,sans-serif" font-size="15" fill="#17263a">5V VIN only for compatible 5V modules.</text>
+<text x="845" y="670" font-family="Arial,sans-serif" font-size="15" fill="#17263a">3.3V modules need regulated 3.3V.</text>
+<text x="845" y="704" font-family="Arial,sans-serif" font-size="15" fill="#17263a">Connect supply GND to ESP32 GND.</text>
+<text x="845" y="742" font-family="Arial,sans-serif" font-size="15" fill="#17263a">Check 3.3V input compatibility.</text>
+<text x="845" y="775" font-family="Arial,sans-serif" font-size="15" fill="#17263a">Firmware assumes active LOW.</text>
+<text x="35" y="875" font-family="Arial,sans-serif" font-size="19" fill="#17263a">Keep mains disconnected. The two ESP32 boards communicate through Wi-Fi.</text>
+<text x="35" y="902" font-family="Arial,sans-serif" font-size="17" fill="#17263a">BOOT must be released during reset. Do not connect 5V to ESP32 GPIO.</text>
+</svg>

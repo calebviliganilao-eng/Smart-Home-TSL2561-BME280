@@ -1,0 +1,4 @@
+  dependencies:
+    espressif/mqtt: "1.1.0"
+    espressif/esp_rainmaker: "^1.0.0"
+    espressif/rmaker_app_network: "^1.4.5"
